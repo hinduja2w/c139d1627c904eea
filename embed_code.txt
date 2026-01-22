@@ -1,0 +1,9 @@
+Video URL:
+https://hinduja2w.github.io/player/?list=https://raw.githubusercontent.com/hinduja2w/c139d1627c904eea/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://hinduja2w.github.io/player/?list=https://raw.githubusercontent.com/hinduja2w/c139d1627c904eea/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 4): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8f8950891ada906f_eng_3.ass
+  - eng (Subtitle 5): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/5a2bc2b0bc8a4594_eng_4.ass
